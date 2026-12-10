@@ -1,0 +1,12 @@
+{
+	"name": "diet6-xml-migrator",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"test": "node --test"
+	},
+	"devDependencies": {
+		"@xmldom/xmldom": "^0.9.12"
+	}
+}

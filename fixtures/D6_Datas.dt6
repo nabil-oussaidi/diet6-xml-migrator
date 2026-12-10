@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCL_Client>
+  <CL_Client>
+    <MyID>P-001</MyID>
+    <Nom>Dupont</Nom>
+    <Prénom>Camille</Prénom>
+    <Civilité>Mme</Civilité>
+    <dateNaissance>1992-05-14T00:00:00</dateNaissance>
+    <Adr1>12 Rue des Lilas</Adr1>
+    <CP>75011</CP>
+    <Ville>Paris</Ville>
+    <Tel1>0601020304</Tel1>
+    <Mail>camille.dupont.exemple@example.invalid</Mail>
+    <Motif>Rééquilibrage alimentaire</Motif>
+    <Patho>
+      <CL_datas>
+        <Nom>Reflux</Nom>
+        <Data1><string>Léger</string></Data1>
+      </CL_datas>
+    </Patho>
+    <CL_RDV>
+      <DateRDV>2025-11-10T00:00:00</DateRDV>
+      <Poids>68,5</Poids>
+      <Taille>168</Taille>
+      <MasseGrasse>28.0</MasseGrasse>
+      <MasseMaigre>49.3</MasseMaigre>
+      <MasseOsseuse>2.4</MasseOsseuse>
+      <Montant>60</Montant>
+      <ModeRèglement>CB</ModeRèglement>
+      <TypeConsultation>Bilan</TypeConsultation>
+      <Texte>Premier bilan nutritionnel</Texte>
+    </CL_RDV>
+  </CL_Client>
+</ArrayOfCL_Client>
